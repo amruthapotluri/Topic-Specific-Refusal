@@ -1,5 +1,9 @@
 # Topic-specific refusal on Llama-3.1-8B-Instruct: fixed addition, CLAS and Steer2Edit
 
+> **TL;DR:** On Llama-3.1-8B-Instruct, context-gated steering (CLAS) raised refusal on risky medical prompts from 74.5% to 95% while keeping benign over-refusal at 11%, against 72% for a fixed steering coefficient. A random-direction control stays flat at baseline.
+>
+> **Authors:** Amrutha Potluri and Pratham Aggarwal designed the experiments together. Amrutha built and ran the Steer2Edit arm (rank-1 weight edits), which reaches 91.5% risky refusal at 8% benign over-refusal with no inference-time hooks. Originally developed in [pratham-aggr/capstone](https://github.com/pratham-aggr/capstone).
+
 One refusal direction, one set of layers. The only difference between the two
 experiments is how the steering coefficient is chosen:
 
